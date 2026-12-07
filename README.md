@@ -1,10 +1,12 @@
-[![Liquid Glass Kit — animated dashboards and glass controls](https://raw.githubusercontent.com/vmgusev/liquidglasskit-showcase/main/assets/liquid-glass-showcase.gif)](https://liquidglasskit.ru/)
+[![Liquid Glass Kit — lamp login, checkout motion and finance workspace](https://raw.githubusercontent.com/vmgusev/liquidglasskit-showcase/main/assets/liquid-glass-interactions.gif)](https://liquidglasskit.ru/)
 
-### Vladislav Gusev · Software Engineer
+### Vladislav Gusev · Backend & Full-stack Developer
 
 Creator of **[Liquid Glass Kit](https://github.com/vmgusev/liquidglasskit-showcase)** — a React UI system with glass materials, design tokens, themes and an agent-readable component registry.
 
-I build across **backend, frontend, mobile, infrastructure and ML**. My current focus is turning Liquid Glass Kit into a reusable product: from component APIs and interaction states to documentation, packaging and browser checks.
+My backend stack is **NestJS, Node.js and PHP**. I also work across frontend, mobile, infrastructure and ML.
+
+Currently building Liquid Glass Kit: component APIs, interaction design, documentation, packaging and browser checks.
 
 **110 components in the live catalog** · Free React core on npm · MIT core · Beta
 
