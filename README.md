@@ -14,4 +14,10 @@ Currently building Liquid Glass Kit: component APIs, interaction design, documen
 
 Working with **React, TypeScript, Next.js, CSS design tokens, Vitest and Playwright** on the kit.
 
-The preview uses real kit components, illustrative data and editorial animation. Catalog coverage and the published npm package can differ; see the project README for release boundaries.
+The kit is in beta; accessibility coverage varies, and the live catalog is broader than the published package. See the [project README](https://github.com/vmgusev/liquidglasskit-showcase) for details.
+
+### Work with me
+
+Open to **remote Backend / Full-stack roles**.
+
+[Telegram · @vmgusev](https://t.me/vmgusev) · [vlad-gusev-official@mail.ru](mailto:vlad-gusev-official@mail.ru)
