@@ -16,6 +16,14 @@ Working with **React, TypeScript, Next.js, CSS design tokens, Vitest and Playwri
 
 The kit is in beta; accessibility coverage varies, and the live catalog is broader than the published package. See the [project README](https://github.com/vmgusev/liquidglasskit-showcase) for details.
 
+### Cramit · Your semester. Your rhythm.
+
+[![Cramit — planning, focus and exam preparation](https://raw.githubusercontent.com/vmgusev/cramit-showcase/main/assets/cramit-preview.gif)](https://cramit.ru/)
+
+A student workspace connecting schedules, tasks, focus sessions, exam preparation and writing projects. Built with **React, Node.js, Express and SQLite**.
+
+[Open Cramit ↗](https://cramit.ru/) · [Product, videos & architecture](https://github.com/vmgusev/cramit-showcase)
+
 ### Work with me
 
 Open to **remote Backend / Full-stack roles**.
